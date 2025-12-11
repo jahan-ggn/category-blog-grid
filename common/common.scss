@@ -141,7 +141,7 @@
   }
 }
 
-@include breakpoint(desktop) {
+@include viewport.from(desktop) {
   .category-blog-grid {
     .topic-list-body {
       grid-template-columns: repeat(4, 1fr);

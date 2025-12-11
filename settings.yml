@@ -1,2 +1,10 @@
-example_setting:
-  default: true
+grid_categories:
+  type: list
+  list_type: category
+  default: ""
+  description: "Select the categories where the Category Blog Grid layout should be applied."
+
+placeholder_image:
+  type: upload
+  default: ""
+  description: "Placeholder image used when a topic has no image."

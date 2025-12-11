@@ -1,6 +1,5 @@
 en:
   theme_metadata:
-    description: Transforms topic lists into a responsive blog-style grid layout for
+    description:
+      Transforms topic lists into a responsive blog-style grid layout for
       selected categories
-    settings:
-      example_setting: A description of a setting.

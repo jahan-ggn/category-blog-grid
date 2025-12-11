@@ -1,0 +1,18 @@
+.category-blog-grid {
+  a,
+  a:visited {
+    color: var(--category-blog-grid-link-color, var(--primary-900));
+  }
+
+  a:hover {
+    color: var(--category-blog-grid-link-hover-color, var(--primary));
+  }
+}
+
+@mixin line-clamp($lines) {
+  display: -webkit-box;
+  -webkit-line-clamp: $lines;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

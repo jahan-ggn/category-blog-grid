@@ -2,4 +2,4 @@
 
 **Theme Summary**
 
-For more information, please see: **url to meta topic**
+Transforms topic lists into a responsive blog-style grid layout for selected categories
